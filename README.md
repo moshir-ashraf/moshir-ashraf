@@ -1,8 +1,6 @@
 <strong><p align="center">
-  Computer Science graduate majoring in Artificial Intelligence, passionate about innovation, education, and interdisciplinary collaboration. I build adaptive systems combining intelligent agents, embedded tech, and gamified apps, and strive to make technical knowledge more accessible through teaching. I'm driven to apply academic knowledge to real-world systems and impactful outreach.
+  Computer Science graduate majoring in Artificial Intelligence, passionate about innovation, education, and interdisciplinary collaboration. I build adaptive data-driven systems combining intelligent agents, embedded tech, and gamified apps, and strive to make technical knowledge more accessible.
 </p></strong>
-<br>
-<p align='center'>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=moshir-ashraf&show_icons=true&locale=en" alt="moshir-ashraf" /></p>
 <br>
 <h3 align="left">Projects:</h3>
 <ul>
